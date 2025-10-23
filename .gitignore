@@ -1,0 +1,62 @@
+# ===============================================
+# ARQUIVO .gitignore NA PASTA RAIZ (projeto_desktop/)
+# ===============================================
+
+# Arquivos de configuração de IDEs e sistema operacional
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+*.swp
+
+# Arquivos de log e cache
+*.log
+
+# =========================
+# FLUTTER FRONTEND (na pasta /frontend)
+# =========================
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.pub-cache/
+frontend/.pub/
+frontend/build/
+
+# Arquivos iOS específicos gerados
+frontend/ios/Flutter/App.framework
+frontend/ios/Flutter/.last_build_id
+frontend/ios/Flutter/flutter_export_environment.sh
+frontend/ios/Runner/GeneratedPluginRegistrant.*
+
+# Arquivos Android específicos gerados
+frontend/android/app/debug/
+frontend/android/app/profile/
+frontend/android/app/release/
+frontend/android/.gradle/
+frontend/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+
+
+# =========================
+# PYTHON BACKEND (na pasta /backend)
+# =========================
+
+# Chave secreta do Firebase (O MAIS IMPORTANTE)
+# Ignora QUALQUER arquivo chamado serviceAccountKey.json dentro da pasta backend.
+backend/serviceAccountKey.json
+
+# Ambiente virtual do Python
+backend/venv/
+
+# Cache do Python
+backend/__pycache__/
+backend/*.pyc
+
+
+# =========================
+# NOTA SOBRE OUTROS ARQUIVOS
+# =========================
+# O arquivo 'google-services.json' (Android) e 'firebase_options.dart' (Flutter)
+# não são secretos e geralmente são mantidos no Git para facilitar a configuração
+# do projeto em outras máquinas. Portanto, eles NÃO foram adicionados aqui.
